@@ -80,6 +80,6 @@ Try rendering a JSON file, or to a structured logging engine such as
 Log4View or Seq.
 Here's an example from our Seq server:
 
-![Now that's what we call rich logging!](images/Seq-logging.png)
+![Now that's what we call rich logging!](images/Seq-logging.PNG)
 
 Now that's what we call rich logging! Exceptions with full stack traces; ambient properties such as the process ID and thread ID; plus other contextual properties such as the transaction that was being processed when the error happened. That is semantic logging.
